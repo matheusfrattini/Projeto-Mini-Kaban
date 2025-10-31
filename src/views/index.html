@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Mini-Kanban</title>
+    </head>
+<body>
+    <h1>Meu Mini-Kanban</h1>
+
+    <div>
+        <input type="text" id="novo-cartao-titulo" placeholder="Título da nova tarefa">
+        <button onclick="criarCartao()">Adicionar Tarefa</button>
+    </div>
+
+    <hr>
+
+    <div style="display: flex; justify-content: space-around;">
+        <div id="coluna-1" style="border: 1px solid black; padding: 10px; width: 30%; min-height: 200px;">
+            <h2>A Fazer</h2>
+        </div>
+        <div id="coluna-2" style="border: 1px solid black; padding: 10px; width: 30%; min-height: 200px;">
+            <h2>Em Andamento</h2>
+        </div>
+        <div id="coluna-3" style="border: 1px solid black; padding: 10px; width: 30%; min-height: 200px;">
+            <h2>Feito</h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
